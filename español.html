@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Paleoclimatología</title>
+
+<style>
+body {
+    margin: 0;
+    background-color: #ffeef5;
+    font-family: Arial, sans-serif;
+}
+
+/* Títulos */
+h1, h2 {
+    color: #d63384;
+    text-shadow: 1px 1px 2px black;
+}
+h1 {
+    font-size: 40px;
+    text-align: center;
+    margin-bottom: 20px;
+    border-bottom: 3px solid white;
+    font-family: 'Courier New', monospace;
+}
+p, li {
+    color: #2c3e50;
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+/* Imágenes */
+img.imagen-pequena {
+    width: 200px;
+    margin: 10px;
+    border-radius: 10px;
+    display: inline-block;
+}
+
+/* Sidebar */
+.sidebar {
+    height: 100vh;
+    width: 220px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background-color: #2c3e50;
+    padding-top: 20px;
+}
+.sidebar a {
+    display: block;
+    color: white;
+    padding: 15px 20px;
+    text-decoration: none;
+    cursor: pointer;
+}
+.sidebar a:hover {
+    background-color: #34495e;
+}
+
+/* Contenido */
+.content {
+    margin-left: 240px;
+    padding: 20px;
+}
+
+/* Cajas */
+.caja {
+    border: 2px solid white;
+    background-color: #fcd6e2;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 12px;
+    box-shadow: 2px 2px 6px #555;
+    display: none;
+}
+.caja.active {
+    display: block;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Sidebar -->
+<div class="sidebar">
+    <a onclick="mostrarSeccion('inicio')">Inicio</a>
+    <a onclick="mostrarSeccion('ciencias')">Ciencias</a>
+    <a onclick="mostrarSeccion('ingles')">Inglés</a>
+    <a onclick="mostrarSeccion('espanol')">Español</a>
+    <a onclick="mostrarSeccion('edfisica')">Ed. Física</a>
+    <a onclick="mostrarSeccion('edambiental')">Ed. Ambiental</a>
+    <a onclick="mostrarSeccion('informatica')">Informática</a>
+    <a onclick="mostrarSeccion('matematicas')">Matemáticas</a>
+</div>
+
+<!-- CONTENIDO -->
+<div class="content">
+<h1>Paleoclimatología</h1>
+
+<!-- INICIO -->
+<div class="caja" id="inicio">
+    <h2>Bienvenido</h2>
+    <p>La <b>paleoclimatología</b> es la ciencia que estudia cómo era el clima de la Tierra en el pasado.</p>
+   
+    <h3>¿Cómo se estudia?</h3>
+    <ul>
+        <li><b>Hielos polares</b></li>
+        <li><b>Sedimentos oceánicos</b></li>
+        <li><b>Anillos de los árboles</b></li>
+        <li><b>Corales</b></li>
+    </ul>
+
